@@ -218,7 +218,9 @@
             p2j8 = new Button();
             p2j9 = new Button();
             LabelOne = new Label();
-            DeBugButton = new Button();
+            StartButton = new Button();
+            label1 = new Label();
+            LabelEnemy = new Label();
             SuspendLayout();
             // 
             // p1a0
@@ -1028,6 +1030,7 @@
             p2a0.Size = new Size(30, 30);
             p2a0.TabIndex = 100;
             p2a0.UseVisualStyleBackColor = true;
+            p2a0.Click += p2Click;
             // 
             // p2a1
             // 
@@ -1036,6 +1039,7 @@
             p2a1.Size = new Size(30, 30);
             p2a1.TabIndex = 101;
             p2a1.UseVisualStyleBackColor = true;
+            p2a1.Click += p2Click;
             // 
             // p2a2
             // 
@@ -1044,6 +1048,7 @@
             p2a2.Size = new Size(30, 30);
             p2a2.TabIndex = 102;
             p2a2.UseVisualStyleBackColor = true;
+            p2a2.Click += p2Click;
             // 
             // p2a3
             // 
@@ -1052,6 +1057,7 @@
             p2a3.Size = new Size(30, 30);
             p2a3.TabIndex = 103;
             p2a3.UseVisualStyleBackColor = true;
+            p2a3.Click += p2Click;
             // 
             // p2a4
             // 
@@ -1060,6 +1066,7 @@
             p2a4.Size = new Size(30, 30);
             p2a4.TabIndex = 104;
             p2a4.UseVisualStyleBackColor = true;
+            p2a4.Click += p2Click;
             // 
             // p2a5
             // 
@@ -1068,6 +1075,7 @@
             p2a5.Size = new Size(30, 30);
             p2a5.TabIndex = 105;
             p2a5.UseVisualStyleBackColor = true;
+            p2a5.Click += p2Click;
             // 
             // p2a6
             // 
@@ -1076,6 +1084,7 @@
             p2a6.Size = new Size(30, 30);
             p2a6.TabIndex = 106;
             p2a6.UseVisualStyleBackColor = true;
+            p2a6.Click += p2Click;
             // 
             // p2a7
             // 
@@ -1084,6 +1093,7 @@
             p2a7.Size = new Size(30, 30);
             p2a7.TabIndex = 107;
             p2a7.UseVisualStyleBackColor = true;
+            p2a7.Click += p2Click;
             // 
             // p2a8
             // 
@@ -1092,6 +1102,7 @@
             p2a8.Size = new Size(30, 30);
             p2a8.TabIndex = 108;
             p2a8.UseVisualStyleBackColor = true;
+            p2a8.Click += p2Click;
             // 
             // p2a9
             // 
@@ -1100,6 +1111,7 @@
             p2a9.Size = new Size(30, 30);
             p2a9.TabIndex = 109;
             p2a9.UseVisualStyleBackColor = true;
+            p2a9.Click += p2Click;
             // 
             // p2b0
             // 
@@ -1108,6 +1120,7 @@
             p2b0.Size = new Size(30, 30);
             p2b0.TabIndex = 110;
             p2b0.UseVisualStyleBackColor = true;
+            p2b0.Click += p2Click;
             // 
             // p2b1
             // 
@@ -1116,6 +1129,7 @@
             p2b1.Size = new Size(30, 30);
             p2b1.TabIndex = 111;
             p2b1.UseVisualStyleBackColor = true;
+            p2b1.Click += p2Click;
             // 
             // p2b2
             // 
@@ -1124,6 +1138,7 @@
             p2b2.Size = new Size(30, 30);
             p2b2.TabIndex = 112;
             p2b2.UseVisualStyleBackColor = true;
+            p2b2.Click += p2Click;
             // 
             // p2b3
             // 
@@ -1132,6 +1147,7 @@
             p2b3.Size = new Size(30, 30);
             p2b3.TabIndex = 113;
             p2b3.UseVisualStyleBackColor = true;
+            p2b3.Click += p2Click;
             // 
             // p2b4
             // 
@@ -1140,6 +1156,7 @@
             p2b4.Size = new Size(30, 30);
             p2b4.TabIndex = 114;
             p2b4.UseVisualStyleBackColor = true;
+            p2b4.Click += p2Click;
             // 
             // p2b5
             // 
@@ -1148,6 +1165,7 @@
             p2b5.Size = new Size(30, 30);
             p2b5.TabIndex = 115;
             p2b5.UseVisualStyleBackColor = true;
+            p2b5.Click += p2Click;
             // 
             // p2b6
             // 
@@ -1156,6 +1174,7 @@
             p2b6.Size = new Size(30, 30);
             p2b6.TabIndex = 116;
             p2b6.UseVisualStyleBackColor = true;
+            p2b6.Click += p2Click;
             // 
             // p2b7
             // 
@@ -1164,6 +1183,7 @@
             p2b7.Size = new Size(30, 30);
             p2b7.TabIndex = 117;
             p2b7.UseVisualStyleBackColor = true;
+            p2b7.Click += p2Click;
             // 
             // p2b8
             // 
@@ -1172,6 +1192,7 @@
             p2b8.Size = new Size(30, 30);
             p2b8.TabIndex = 118;
             p2b8.UseVisualStyleBackColor = true;
+            p2b8.Click += p2Click;
             // 
             // p2b9
             // 
@@ -1180,6 +1201,7 @@
             p2b9.Size = new Size(30, 30);
             p2b9.TabIndex = 119;
             p2b9.UseVisualStyleBackColor = true;
+            p2b9.Click += p2Click;
             // 
             // p2c0
             // 
@@ -1188,6 +1210,7 @@
             p2c0.Size = new Size(30, 30);
             p2c0.TabIndex = 120;
             p2c0.UseVisualStyleBackColor = true;
+            p2c0.Click += p2Click;
             // 
             // p2c1
             // 
@@ -1196,6 +1219,7 @@
             p2c1.Size = new Size(30, 30);
             p2c1.TabIndex = 121;
             p2c1.UseVisualStyleBackColor = true;
+            p2c1.Click += p2Click;
             // 
             // p2c2
             // 
@@ -1204,6 +1228,7 @@
             p2c2.Size = new Size(30, 30);
             p2c2.TabIndex = 122;
             p2c2.UseVisualStyleBackColor = true;
+            p2c2.Click += p2Click;
             // 
             // p2c3
             // 
@@ -1212,6 +1237,7 @@
             p2c3.Size = new Size(30, 30);
             p2c3.TabIndex = 123;
             p2c3.UseVisualStyleBackColor = true;
+            p2c3.Click += p2Click;
             // 
             // p2c4
             // 
@@ -1220,6 +1246,7 @@
             p2c4.Size = new Size(30, 30);
             p2c4.TabIndex = 124;
             p2c4.UseVisualStyleBackColor = true;
+            p2c4.Click += p2Click;
             // 
             // p2c5
             // 
@@ -1228,6 +1255,7 @@
             p2c5.Size = new Size(30, 30);
             p2c5.TabIndex = 125;
             p2c5.UseVisualStyleBackColor = true;
+            p2c5.Click += p2Click;
             // 
             // p2c6
             // 
@@ -1236,6 +1264,7 @@
             p2c6.Size = new Size(30, 30);
             p2c6.TabIndex = 126;
             p2c6.UseVisualStyleBackColor = true;
+            p2c6.Click += p2Click;
             // 
             // p2c7
             // 
@@ -1244,6 +1273,7 @@
             p2c7.Size = new Size(30, 30);
             p2c7.TabIndex = 127;
             p2c7.UseVisualStyleBackColor = true;
+            p2c7.Click += p2Click;
             // 
             // p2c8
             // 
@@ -1252,6 +1282,7 @@
             p2c8.Size = new Size(30, 30);
             p2c8.TabIndex = 128;
             p2c8.UseVisualStyleBackColor = true;
+            p2c8.Click += p2Click;
             // 
             // p2c9
             // 
@@ -1260,6 +1291,7 @@
             p2c9.Size = new Size(30, 30);
             p2c9.TabIndex = 129;
             p2c9.UseVisualStyleBackColor = true;
+            p2c9.Click += p2Click;
             // 
             // p2d0
             // 
@@ -1268,6 +1300,7 @@
             p2d0.Size = new Size(30, 30);
             p2d0.TabIndex = 130;
             p2d0.UseVisualStyleBackColor = true;
+            p2d0.Click += p2Click;
             // 
             // p2d1
             // 
@@ -1276,6 +1309,7 @@
             p2d1.Size = new Size(30, 30);
             p2d1.TabIndex = 131;
             p2d1.UseVisualStyleBackColor = true;
+            p2d1.Click += p2Click;
             // 
             // p2d2
             // 
@@ -1284,6 +1318,7 @@
             p2d2.Size = new Size(30, 30);
             p2d2.TabIndex = 132;
             p2d2.UseVisualStyleBackColor = true;
+            p2d2.Click += p2Click;
             // 
             // p2d3
             // 
@@ -1292,6 +1327,7 @@
             p2d3.Size = new Size(30, 30);
             p2d3.TabIndex = 133;
             p2d3.UseVisualStyleBackColor = true;
+            p2d3.Click += p2Click;
             // 
             // p2d4
             // 
@@ -1300,6 +1336,7 @@
             p2d4.Size = new Size(30, 30);
             p2d4.TabIndex = 134;
             p2d4.UseVisualStyleBackColor = true;
+            p2d4.Click += p2Click;
             // 
             // p2d5
             // 
@@ -1308,6 +1345,7 @@
             p2d5.Size = new Size(30, 30);
             p2d5.TabIndex = 135;
             p2d5.UseVisualStyleBackColor = true;
+            p2d5.Click += p2Click;
             // 
             // p2d6
             // 
@@ -1316,6 +1354,7 @@
             p2d6.Size = new Size(30, 30);
             p2d6.TabIndex = 136;
             p2d6.UseVisualStyleBackColor = true;
+            p2d6.Click += p2Click;
             // 
             // p2d7
             // 
@@ -1324,6 +1363,7 @@
             p2d7.Size = new Size(30, 30);
             p2d7.TabIndex = 137;
             p2d7.UseVisualStyleBackColor = true;
+            p2d7.Click += p2Click;
             // 
             // p2d8
             // 
@@ -1332,6 +1372,7 @@
             p2d8.Size = new Size(30, 30);
             p2d8.TabIndex = 138;
             p2d8.UseVisualStyleBackColor = true;
+            p2d8.Click += p2Click;
             // 
             // p2d9
             // 
@@ -1340,6 +1381,7 @@
             p2d9.Size = new Size(30, 30);
             p2d9.TabIndex = 139;
             p2d9.UseVisualStyleBackColor = true;
+            p2d9.Click += p2Click;
             // 
             // p2e0
             // 
@@ -1348,6 +1390,7 @@
             p2e0.Size = new Size(30, 30);
             p2e0.TabIndex = 140;
             p2e0.UseVisualStyleBackColor = true;
+            p2e0.Click += p2Click;
             // 
             // p2e1
             // 
@@ -1356,6 +1399,7 @@
             p2e1.Size = new Size(30, 30);
             p2e1.TabIndex = 141;
             p2e1.UseVisualStyleBackColor = true;
+            p2e1.Click += p2Click;
             // 
             // p2e2
             // 
@@ -1364,6 +1408,7 @@
             p2e2.Size = new Size(30, 30);
             p2e2.TabIndex = 142;
             p2e2.UseVisualStyleBackColor = true;
+            p2e2.Click += p2Click;
             // 
             // p2e3
             // 
@@ -1372,6 +1417,7 @@
             p2e3.Size = new Size(30, 30);
             p2e3.TabIndex = 143;
             p2e3.UseVisualStyleBackColor = true;
+            p2e3.Click += p2Click;
             // 
             // p2e4
             // 
@@ -1380,6 +1426,7 @@
             p2e4.Size = new Size(30, 30);
             p2e4.TabIndex = 144;
             p2e4.UseVisualStyleBackColor = true;
+            p2e4.Click += p2Click;
             // 
             // p2e5
             // 
@@ -1388,6 +1435,7 @@
             p2e5.Size = new Size(30, 30);
             p2e5.TabIndex = 145;
             p2e5.UseVisualStyleBackColor = true;
+            p2e5.Click += p2Click;
             // 
             // p2e6
             // 
@@ -1396,6 +1444,7 @@
             p2e6.Size = new Size(30, 30);
             p2e6.TabIndex = 146;
             p2e6.UseVisualStyleBackColor = true;
+            p2e6.Click += p2Click;
             // 
             // p2e7
             // 
@@ -1404,6 +1453,7 @@
             p2e7.Size = new Size(30, 30);
             p2e7.TabIndex = 147;
             p2e7.UseVisualStyleBackColor = true;
+            p2e7.Click += p2Click;
             // 
             // p2e8
             // 
@@ -1412,6 +1462,7 @@
             p2e8.Size = new Size(30, 30);
             p2e8.TabIndex = 148;
             p2e8.UseVisualStyleBackColor = true;
+            p2e8.Click += p2Click;
             // 
             // p2e9
             // 
@@ -1420,6 +1471,7 @@
             p2e9.Size = new Size(30, 30);
             p2e9.TabIndex = 149;
             p2e9.UseVisualStyleBackColor = true;
+            p2e9.Click += p2Click;
             // 
             // p2f0
             // 
@@ -1428,6 +1480,7 @@
             p2f0.Size = new Size(30, 30);
             p2f0.TabIndex = 150;
             p2f0.UseVisualStyleBackColor = true;
+            p2f0.Click += p2Click;
             // 
             // p2f1
             // 
@@ -1436,6 +1489,7 @@
             p2f1.Size = new Size(30, 30);
             p2f1.TabIndex = 151;
             p2f1.UseVisualStyleBackColor = true;
+            p2f1.Click += p2Click;
             // 
             // p2f2
             // 
@@ -1444,6 +1498,7 @@
             p2f2.Size = new Size(30, 30);
             p2f2.TabIndex = 152;
             p2f2.UseVisualStyleBackColor = true;
+            p2f2.Click += p2Click;
             // 
             // p2f3
             // 
@@ -1452,6 +1507,7 @@
             p2f3.Size = new Size(30, 30);
             p2f3.TabIndex = 153;
             p2f3.UseVisualStyleBackColor = true;
+            p2f3.Click += p2Click;
             // 
             // p2f4
             // 
@@ -1460,6 +1516,7 @@
             p2f4.Size = new Size(30, 30);
             p2f4.TabIndex = 154;
             p2f4.UseVisualStyleBackColor = true;
+            p2f4.Click += p2Click;
             // 
             // p2f5
             // 
@@ -1468,6 +1525,7 @@
             p2f5.Size = new Size(30, 30);
             p2f5.TabIndex = 155;
             p2f5.UseVisualStyleBackColor = true;
+            p2f5.Click += p2Click;
             // 
             // p2f6
             // 
@@ -1476,6 +1534,7 @@
             p2f6.Size = new Size(30, 30);
             p2f6.TabIndex = 156;
             p2f6.UseVisualStyleBackColor = true;
+            p2f6.Click += p2Click;
             // 
             // p2f7
             // 
@@ -1484,6 +1543,7 @@
             p2f7.Size = new Size(30, 30);
             p2f7.TabIndex = 157;
             p2f7.UseVisualStyleBackColor = true;
+            p2f7.Click += p2Click;
             // 
             // p2f8
             // 
@@ -1492,6 +1552,7 @@
             p2f8.Size = new Size(30, 30);
             p2f8.TabIndex = 158;
             p2f8.UseVisualStyleBackColor = true;
+            p2f8.Click += p2Click;
             // 
             // p2f9
             // 
@@ -1500,6 +1561,7 @@
             p2f9.Size = new Size(30, 30);
             p2f9.TabIndex = 159;
             p2f9.UseVisualStyleBackColor = true;
+            p2f9.Click += p2Click;
             // 
             // p2g0
             // 
@@ -1508,6 +1570,7 @@
             p2g0.Size = new Size(30, 30);
             p2g0.TabIndex = 160;
             p2g0.UseVisualStyleBackColor = true;
+            p2g0.Click += p2Click;
             // 
             // p2g1
             // 
@@ -1516,6 +1579,7 @@
             p2g1.Size = new Size(30, 30);
             p2g1.TabIndex = 161;
             p2g1.UseVisualStyleBackColor = true;
+            p2g1.Click += p2Click;
             // 
             // p2g2
             // 
@@ -1524,6 +1588,7 @@
             p2g2.Size = new Size(30, 30);
             p2g2.TabIndex = 162;
             p2g2.UseVisualStyleBackColor = true;
+            p2g2.Click += p2Click;
             // 
             // p2g3
             // 
@@ -1532,6 +1597,7 @@
             p2g3.Size = new Size(30, 30);
             p2g3.TabIndex = 163;
             p2g3.UseVisualStyleBackColor = true;
+            p2g3.Click += p2Click;
             // 
             // p2g4
             // 
@@ -1540,6 +1606,7 @@
             p2g4.Size = new Size(30, 30);
             p2g4.TabIndex = 164;
             p2g4.UseVisualStyleBackColor = true;
+            p2g4.Click += p2Click;
             // 
             // p2g5
             // 
@@ -1548,6 +1615,7 @@
             p2g5.Size = new Size(30, 30);
             p2g5.TabIndex = 165;
             p2g5.UseVisualStyleBackColor = true;
+            p2g5.Click += p2Click;
             // 
             // p2g6
             // 
@@ -1556,6 +1624,7 @@
             p2g6.Size = new Size(30, 30);
             p2g6.TabIndex = 166;
             p2g6.UseVisualStyleBackColor = true;
+            p2g6.Click += p2Click;
             // 
             // p2g7
             // 
@@ -1564,6 +1633,7 @@
             p2g7.Size = new Size(30, 30);
             p2g7.TabIndex = 167;
             p2g7.UseVisualStyleBackColor = true;
+            p2g7.Click += p2Click;
             // 
             // p2g8
             // 
@@ -1572,6 +1642,7 @@
             p2g8.Size = new Size(30, 30);
             p2g8.TabIndex = 168;
             p2g8.UseVisualStyleBackColor = true;
+            p2g8.Click += p2Click;
             // 
             // p2g9
             // 
@@ -1580,6 +1651,7 @@
             p2g9.Size = new Size(30, 30);
             p2g9.TabIndex = 169;
             p2g9.UseVisualStyleBackColor = true;
+            p2g9.Click += p2Click;
             // 
             // p2h0
             // 
@@ -1588,6 +1660,7 @@
             p2h0.Size = new Size(30, 30);
             p2h0.TabIndex = 170;
             p2h0.UseVisualStyleBackColor = true;
+            p2h0.Click += p2Click;
             // 
             // p2h1
             // 
@@ -1596,6 +1669,7 @@
             p2h1.Size = new Size(30, 30);
             p2h1.TabIndex = 171;
             p2h1.UseVisualStyleBackColor = true;
+            p2h1.Click += p2Click;
             // 
             // p2h2
             // 
@@ -1604,6 +1678,7 @@
             p2h2.Size = new Size(30, 30);
             p2h2.TabIndex = 172;
             p2h2.UseVisualStyleBackColor = true;
+            p2h2.Click += p2Click;
             // 
             // p2h3
             // 
@@ -1612,6 +1687,7 @@
             p2h3.Size = new Size(30, 30);
             p2h3.TabIndex = 173;
             p2h3.UseVisualStyleBackColor = true;
+            p2h3.Click += p2Click;
             // 
             // p2h4
             // 
@@ -1620,6 +1696,7 @@
             p2h4.Size = new Size(30, 30);
             p2h4.TabIndex = 174;
             p2h4.UseVisualStyleBackColor = true;
+            p2h4.Click += p2Click;
             // 
             // p2h5
             // 
@@ -1628,6 +1705,7 @@
             p2h5.Size = new Size(30, 30);
             p2h5.TabIndex = 175;
             p2h5.UseVisualStyleBackColor = true;
+            p2h5.Click += p2Click;
             // 
             // p2h6
             // 
@@ -1636,6 +1714,7 @@
             p2h6.Size = new Size(30, 30);
             p2h6.TabIndex = 176;
             p2h6.UseVisualStyleBackColor = true;
+            p2h6.Click += p2Click;
             // 
             // p2h7
             // 
@@ -1644,6 +1723,7 @@
             p2h7.Size = new Size(30, 30);
             p2h7.TabIndex = 177;
             p2h7.UseVisualStyleBackColor = true;
+            p2h7.Click += p2Click;
             // 
             // p2h8
             // 
@@ -1652,6 +1732,7 @@
             p2h8.Size = new Size(30, 30);
             p2h8.TabIndex = 178;
             p2h8.UseVisualStyleBackColor = true;
+            p2h8.Click += p2Click;
             // 
             // p2h9
             // 
@@ -1660,6 +1741,7 @@
             p2h9.Size = new Size(30, 30);
             p2h9.TabIndex = 179;
             p2h9.UseVisualStyleBackColor = true;
+            p2h9.Click += p2Click;
             // 
             // p2i0
             // 
@@ -1668,6 +1750,7 @@
             p2i0.Size = new Size(30, 30);
             p2i0.TabIndex = 180;
             p2i0.UseVisualStyleBackColor = true;
+            p2i0.Click += p2Click;
             // 
             // p2i1
             // 
@@ -1676,6 +1759,7 @@
             p2i1.Size = new Size(30, 30);
             p2i1.TabIndex = 181;
             p2i1.UseVisualStyleBackColor = true;
+            p2i1.Click += p2Click;
             // 
             // p2i2
             // 
@@ -1684,6 +1768,7 @@
             p2i2.Size = new Size(30, 30);
             p2i2.TabIndex = 182;
             p2i2.UseVisualStyleBackColor = true;
+            p2i2.Click += p2Click;
             // 
             // p2i3
             // 
@@ -1692,6 +1777,7 @@
             p2i3.Size = new Size(30, 30);
             p2i3.TabIndex = 183;
             p2i3.UseVisualStyleBackColor = true;
+            p2i3.Click += p2Click;
             // 
             // p2i4
             // 
@@ -1700,6 +1786,7 @@
             p2i4.Size = new Size(30, 30);
             p2i4.TabIndex = 184;
             p2i4.UseVisualStyleBackColor = true;
+            p2i4.Click += p2Click;
             // 
             // p2i5
             // 
@@ -1708,6 +1795,7 @@
             p2i5.Size = new Size(30, 30);
             p2i5.TabIndex = 185;
             p2i5.UseVisualStyleBackColor = true;
+            p2i5.Click += p2Click;
             // 
             // p2i6
             // 
@@ -1716,6 +1804,7 @@
             p2i6.Size = new Size(30, 30);
             p2i6.TabIndex = 186;
             p2i6.UseVisualStyleBackColor = true;
+            p2i6.Click += p2Click;
             // 
             // p2i7
             // 
@@ -1724,6 +1813,7 @@
             p2i7.Size = new Size(30, 30);
             p2i7.TabIndex = 187;
             p2i7.UseVisualStyleBackColor = true;
+            p2i7.Click += p2Click;
             // 
             // p2i8
             // 
@@ -1732,6 +1822,7 @@
             p2i8.Size = new Size(30, 30);
             p2i8.TabIndex = 188;
             p2i8.UseVisualStyleBackColor = true;
+            p2i8.Click += p2Click;
             // 
             // p2i9
             // 
@@ -1740,6 +1831,7 @@
             p2i9.Size = new Size(30, 30);
             p2i9.TabIndex = 189;
             p2i9.UseVisualStyleBackColor = true;
+            p2i9.Click += p2Click;
             // 
             // p2j0
             // 
@@ -1748,6 +1840,7 @@
             p2j0.Size = new Size(30, 30);
             p2j0.TabIndex = 190;
             p2j0.UseVisualStyleBackColor = true;
+            p2j0.Click += p2Click;
             // 
             // p2j1
             // 
@@ -1756,6 +1849,7 @@
             p2j1.Size = new Size(30, 30);
             p2j1.TabIndex = 191;
             p2j1.UseVisualStyleBackColor = true;
+            p2j1.Click += p2Click;
             // 
             // p2j2
             // 
@@ -1764,6 +1858,7 @@
             p2j2.Size = new Size(30, 30);
             p2j2.TabIndex = 192;
             p2j2.UseVisualStyleBackColor = true;
+            p2j2.Click += p2Click;
             // 
             // p2j3
             // 
@@ -1772,6 +1867,7 @@
             p2j3.Size = new Size(30, 30);
             p2j3.TabIndex = 193;
             p2j3.UseVisualStyleBackColor = true;
+            p2j3.Click += p2Click;
             // 
             // p2j4
             // 
@@ -1780,6 +1876,7 @@
             p2j4.Size = new Size(30, 30);
             p2j4.TabIndex = 194;
             p2j4.UseVisualStyleBackColor = true;
+            p2j4.Click += p2Click;
             // 
             // p2j5
             // 
@@ -1788,6 +1885,7 @@
             p2j5.Size = new Size(30, 30);
             p2j5.TabIndex = 195;
             p2j5.UseVisualStyleBackColor = true;
+            p2j5.Click += p2Click;
             // 
             // p2j6
             // 
@@ -1796,6 +1894,7 @@
             p2j6.Size = new Size(30, 30);
             p2j6.TabIndex = 196;
             p2j6.UseVisualStyleBackColor = true;
+            p2j6.Click += p2Click;
             // 
             // p2j7
             // 
@@ -1804,6 +1903,7 @@
             p2j7.Size = new Size(30, 30);
             p2j7.TabIndex = 197;
             p2j7.UseVisualStyleBackColor = true;
+            p2j7.Click += p2Click;
             // 
             // p2j8
             // 
@@ -1812,6 +1912,7 @@
             p2j8.Size = new Size(30, 30);
             p2j8.TabIndex = 198;
             p2j8.UseVisualStyleBackColor = true;
+            p2j8.Click += p2Click;
             // 
             // p2j9
             // 
@@ -1820,120 +1921,8 @@
             p2j9.Size = new Size(30, 30);
             p2j9.TabIndex = 199;
             p2j9.UseVisualStyleBackColor = true;
-            //
-            //Click Event
-            //
-            // 
-            p2a0.Click += p2Click;
-            p2a1.Click += p2Click;
-            p2a2.Click += p2Click;
-            p2a3.Click += p2Click;
-            p2a4.Click += p2Click;
-            p2a5.Click += p2Click;
-            p2a6.Click += p2Click;
-            p2a7.Click += p2Click;
-            p2a8.Click += p2Click;
-            p2a9.Click += p2Click;
-
-            p2b0.Click += p2Click;
-            p2b1.Click += p2Click;
-            p2b2.Click += p2Click;
-            p2b3.Click += p2Click;
-            p2b4.Click += p2Click;
-            p2b5.Click += p2Click;
-            p2b6.Click += p2Click;
-            p2b7.Click += p2Click;
-            p2b8.Click += p2Click;
-            p2b9.Click += p2Click;
-
-            p2c0.Click += p2Click;
-            p2c1.Click += p2Click;
-            p2c2.Click += p2Click;
-            p2c3.Click += p2Click;
-            p2c4.Click += p2Click;
-            p2c5.Click += p2Click;
-            p2c6.Click += p2Click;
-            p2c7.Click += p2Click;
-            p2c8.Click += p2Click;
-            p2c9.Click += p2Click;
-
-            p2d0.Click += p2Click;
-            p2d1.Click += p2Click;
-            p2d2.Click += p2Click;
-            p2d3.Click += p2Click;
-            p2d4.Click += p2Click;
-            p2d5.Click += p2Click;
-            p2d6.Click += p2Click;
-            p2d7.Click += p2Click;
-            p2d8.Click += p2Click;
-            p2d9.Click += p2Click;
-
-            p2e0.Click += p2Click;
-            p2e1.Click += p2Click;
-            p2e2.Click += p2Click;
-            p2e3.Click += p2Click;
-            p2e4.Click += p2Click;
-            p2e5.Click += p2Click;
-            p2e6.Click += p2Click;
-            p2e7.Click += p2Click;
-            p2e8.Click += p2Click;
-            p2e9.Click += p2Click;
-
-            p2f0.Click += p2Click;
-            p2f1.Click += p2Click;
-            p2f2.Click += p2Click;
-            p2f3.Click += p2Click;
-            p2f4.Click += p2Click;
-            p2f5.Click += p2Click;
-            p2f6.Click += p2Click;
-            p2f7.Click += p2Click;
-            p2f8.Click += p2Click;
-            p2f9.Click += p2Click;
-
-            p2g0.Click += p2Click;
-            p2g1.Click += p2Click;
-            p2g2.Click += p2Click;
-            p2g3.Click += p2Click;
-            p2g4.Click += p2Click;
-            p2g5.Click += p2Click;
-            p2g6.Click += p2Click;
-            p2g7.Click += p2Click;
-            p2g8.Click += p2Click;
-            p2g9.Click += p2Click;
-
-            p2h0.Click += p2Click;
-            p2h1.Click += p2Click;
-            p2h2.Click += p2Click;
-            p2h3.Click += p2Click;
-            p2h4.Click += p2Click;
-            p2h5.Click += p2Click;
-            p2h6.Click += p2Click;
-            p2h7.Click += p2Click;
-            p2h8.Click += p2Click;
-            p2h9.Click += p2Click;
-
-            p2i0.Click += p2Click;
-            p2i1.Click += p2Click;
-            p2i2.Click += p2Click;
-            p2i3.Click += p2Click;
-            p2i4.Click += p2Click;
-            p2i5.Click += p2Click;
-            p2i6.Click += p2Click;
-            p2i7.Click += p2Click;
-            p2i8.Click += p2Click;
-            p2i9.Click += p2Click;
-
-            p2j0.Click += p2Click;
-            p2j1.Click += p2Click;
-            p2j2.Click += p2Click;
-            p2j3.Click += p2Click;
-            p2j4.Click += p2Click;
-            p2j5.Click += p2Click;
-            p2j6.Click += p2Click;
-            p2j7.Click += p2Click;
-            p2j8.Click += p2Click;
             p2j9.Click += p2Click;
-
+            // 
             // LabelOne
             // 
             LabelOne.AutoSize = true;
@@ -1943,21 +1932,40 @@
             LabelOne.TabIndex = 200;
             LabelOne.Text = "Your Area";
             // 
-            // DeBugButton
+            // StartButton
             // 
-            DeBugButton.Location = new Point(336, 373);
-            DeBugButton.Name = "DeBugButton";
-            DeBugButton.Size = new Size(102, 30);
-            DeBugButton.TabIndex = 201;
-            DeBugButton.UseVisualStyleBackColor = true;
-            DeBugButton.Click += DeBugButton_Click;
+            StartButton.Location = new Point(336, 373);
+            StartButton.Name = "StartButton";
+            StartButton.Size = new Size(102, 30);
+            StartButton.TabIndex = 201;
+            StartButton.UseVisualStyleBackColor = true;
+            StartButton.Click += DeBugButton_Click;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(452, 373);
+            label1.Name = "label1";
+            label1.Size = new Size(75, 15);
+            label1.TabIndex = 202;
+            label1.Text = "Enemys Area";
+            // 
+            // LabelEnemy
+            // 
+            LabelEnemy.Location = new Point(533, 373);
+            LabelEnemy.Name = "LabelEnemy";
+            LabelEnemy.Size = new Size(229, 32);
+            LabelEnemy.TabIndex = 203;
+            LabelEnemy.Text = "label2";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(774, 414);
-            Controls.Add(DeBugButton);
+            Controls.Add(LabelEnemy);
+            Controls.Add(label1);
+            Controls.Add(StartButton);
             Controls.Add(LabelOne);
             Controls.Add(p1a0);
             Controls.Add(p1a1);
@@ -2368,6 +2376,8 @@
         private Button p2j8;
         private Button p2j9;
         private Label LabelOne;
-        private Button DeBugButton;
+        private Button StartButton;
+        private Label label1;
+        private Label LabelEnemy;
     }
 }

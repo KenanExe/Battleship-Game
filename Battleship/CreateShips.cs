@@ -5,6 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.Window;
+using static Battleship.CoordinatesManagement;
 
 namespace Battleship
 {
@@ -18,15 +19,17 @@ namespace Battleship
             int Ship1CenterHorizontal = random.Next(0, 10);
             string Ship1Center = $"p2{Ship1Key}{Ship1CenterHorizontal}";
             bool TryFit = false;
-            for (int i = 0; i < 4; i++)
+
+            for (int i = 0; i < 8; i++)
             {
                 bool result = CheakRotation(controls, Ship1Center, ShipSize, Ship1Key, Ship1CenterHorizontal);
                 if (result)
                 {
                     TryFit = true;
+                    CoordinatesManagement.SetCoordinates();
                     break;
                 }
-                if (i == 3 && !result)
+                if (i == 7 && !result)
                 {
                     TryFit = false;
                     break;
@@ -219,6 +222,7 @@ namespace Battleship
                 if (FindButton.Length > 0 && FindButton[0] is Button Ship)
                 {
                     Ship.RightToLeft = RightToLeft.Yes;
+                    CoordinatesManagement.AddCoordinates(ButtonName);
                     //Ship.BackColor = Color.Green;
                 }
             }
@@ -228,6 +232,7 @@ namespace Battleship
                 if (FindButton.Length > 0 && FindButton[0] is Button Ship)
                 {
                     Ship.RightToLeft = RightToLeft.No;
+                    CoordinatesManagement.DelCoordinates();
                     //Ship.BackColor = Color.LightGray;
                 }
             }
